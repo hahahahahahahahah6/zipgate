@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zipgate"
-version = "0.1.0"
+version = "0.2.0"
 description = "Audit wheels and zips for malformed ZIP64 structures (uv#19440, wheel#692)"
 readme = "README.md"
 license = { text = "MIT" }
