@@ -21,4 +21,4 @@ checks the ZIP64 extra field (0x0001) against APPNOTE 4.5.3:
 from .checker import Finding, Verdict, audit_zip
 
 __all__ = ["Finding", "Verdict", "audit_zip"]
-__version__ = "0.1.0"
+__version__ = "0.2.0"
